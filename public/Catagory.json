@@ -1,0 +1,50 @@
+[
+    {
+      "id": 1,
+      "name": "Technology",
+      "slug": "technology",
+      "description": "নতুন প্রযুক্তি, গ্যাজেট, টিউটোরিয়াল ও রিভিউ।",
+      
+      "post_count": 12
+    },
+    {
+      "id": 2,
+      "name": "Travel",
+      "slug": "travel",
+      "description": "ট্রাভেল গাইড, ডেস্টিনেশন রিভিউ ও সফর টিপস।",
+      
+      "post_count": 8
+    },
+    {
+      "id": 3,
+      "name": "Food",
+      "slug": "food",
+      "description": "রেসিপি, রেস্টুরেন্ট রিভিউ ও ফুড কালচারের লেখা।",
+     
+      "post_count": 15
+    },
+    {
+      "id": 4,
+      "name": "Lifestyle",
+      "slug": "lifestyle",
+      "description": "লাইফস্টাইল, হেলথ, পার্সনাল ডেভেলপমেন্ট।",
+      
+      "post_count": 20
+    },
+    {
+      "id": 5,
+      "name": "Business",
+      "slug": "business",
+      "description": "বিজনেস নিউজ, স্টার্টআপ কেস ও মার্কেট ইনসাইট।",
+     
+      "post_count": 6
+    },
+    {
+      "id": 6,
+      "name": "Entertainment",
+      "slug": "entertainment",
+      "description": "ফিল্ম, মিউজিক, সেলিব্রিটি ও বিনোদন সম্পর্কিত আপডেট।",
+      
+      "post_count": 9
+    }
+  ]

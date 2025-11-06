@@ -1,0 +1,153 @@
+[
+    {
+      "id": 101,
+      "title": "2025-er Top 10 AI Tools jeigulo proyojon",
+      "slug": "2025-top-10-ai-tools",
+      
+      "category_id": 1,
+      "author": "Rafi Hossain",
+      "published_at": "2025-08-12T10:30:00Z",
+      "excerpt": "২০২৫ সালে কাজে লাগবে এমন ১০টি AI টুল — সংক্ষিপ্ত রিভিউ এবং কিভাবে ব্যবহার করবেন।",
+      "content": "বিস্তৃত কনটেন্ট এখানে থাকবে — টুলগুলোর তুলনা, দিছ-ফিচার, মূল্যায়ন ইত্যাদি।",
+      "tags": ["AI", "tools", "productivity"],
+      "views": 14520,
+      "comments_count": 4,
+      "comments": [
+        {
+          "id": 9001,
+          "author": "Lina",
+          "text": "চমৎকার লিস্ট — ৩ নম্বর টুলটা সত্যিই কাজে দিয়েছে।",
+          "posted_at": "2025-08-13T09:14:00Z"
+        },
+        {
+          "id": 9002,
+          "author": "Sabbir",
+          "text": "৪ নম্বর টুলের কোনো ফ্রি বিকল্প আছে কি?",
+          "posted_at": "2025-08-13T12:02:00Z"
+        }
+      ],
+     "picture": "src/assets/7454574545-440x440.webp"
+    },
+    {
+      "id": 102,
+      "title": "Sundarban Weekend: 48 ghontar Perfect Itinerary",
+      "slug": "sundarban-weekend-itinerary",
+      "category_id": 2,
+      "author": "Mitu Akter",
+      "published_at": "2025-07-01T06:00:00Z",
+      "excerpt": "কম সময়ে সুন্দরবন দেখার সম্পূর্ণ প্ল্যান — বোট, রুট, খরচ ও packing টিপস।",
+      "content": "বিস্তারিত ভ্রমণ নোটস, নিরাপত্তা টিপস এবং পরিবহন অপশন।",
+      "tags": ["Sundarban", "travel", "itinerary"],
+      "views": 8230,
+      "comments_count": 3,
+      "comments": [
+        {
+          "id": 9003,
+          "author": "Rashed",
+          "text": "খুবই কাজের গাইড, ধন্যবাদ!",
+          "posted_at": "2025-07-02T14:20:00Z"
+        }
+      ],
+     "picture": "src/assets/664564563-440x440.webp"
+    },
+    {
+      "id": 103,
+      "title": "রেস্টুরেন্ট রিভিউ: ঢাকার সেরা ৫ নৈবেদ্য",
+      "slug": "dhaka-top-5-restaurants",
+      "category_id": 3,
+      "author": "Taslima Rahman",
+      "published_at": "2025-06-20T18:45:00Z",
+      "excerpt": "ঢাকায় কোথায় খাবেন — ৫টি রেস্টুরেন্টের স্বাদ, পরিবেশ ও দাম-মান বিশ্লেষণ।",
+      "content": "মেনু, দাম, লোকেশন ও ব্যক্তিগত রেটিংসহ রিভিউ।",
+      "tags": ["food", "dhaka", "reviews"],
+      "views": 10234,
+      "comments_count": 6,
+      "comments": [
+        {
+          "id": 9004,
+          "author": "Farhana",
+          "text": "৩ নম্বর জায়গায় গিয়ে ভালো অভিজ্ঞতা পেয়েছি।",
+          "posted_at": "2025-06-21T11:30:00Z"
+        },
+        {
+          "id": 9005,
+          "author": "Imran",
+          "text": "মূল্য বিষয়ে আরও বিস্তারিত দিলে ভাল হত।",
+          "posted_at": "2025-06-21T12:05:00Z"
+        }
+      ],
+      "picture": "src/assets/arafed-skateboard-with-colorful-design-440x440.webp"
+    },
+    {
+      "id": 104,
+      "title": "Work-from-home Routine: Productivity Hacks",
+      "slug": "wfh-productivity-hacks",
+      "category_id": 4,
+      "author": "Nabila Chowdhury",
+      "published_at": "2025-05-10T08:00:00Z",
+      "excerpt": "দৈনিক রুটিন ও অনুশীলন যা আপনার WFH দিনকে আরো ফলপ্রসূ করবে।",
+      "content": "টাইম ব্লকিং, মাইক্রো-ব্রেকস, ডিজিটাল ডিটক্স ইত্যাদি কৌশল।",
+      "tags": ["productivity", "wfh", "routine"],
+      "views": 6590,
+      "comments_count": 2,
+      "comments": [
+        {
+          "id": 9006,
+          "author": "Shahed",
+          "text": " টাইম-ব্লকিং আমি ট্রাই করলাম — সত্যিই কাজ করেছে।",
+          "posted_at": "2025-05-11T07:10:00Z"
+        }
+      ],
+      "picture": "https://i.ibb.co.com/prMPswkH/blog3.jpg"
+    },
+    {
+      "id": 105,
+      "title": "Startup Funding: First 6 Months-er Checklist",
+      "slug": "startup-funding-first-6-months",
+      "category_id": 5,
+      "author": "Arif Khan",
+      "published_at": "2025-04-02T13:25:00Z",
+      "excerpt": "নতুন স্টার্টআপ হলে প্রথম ছয় মাসে কোন কোন কাজ বাঞ্ছনীয় — ইনভেস্টর, পিভট ও মাইলস্টোন।",
+      "content": "ব্যবসায়িক পরিকল্পনা, প্রোটোটাইপ, গ্রোথ মেট্রিকস ও লিগ্যাল চেকলিস্ট।",
+      "tags": ["startup", "funding", "business"],
+      "views": 4310,
+      "comments_count": 1,
+      "comments": [
+        {
+          "id": 9007,
+          "author": "Nayeem",
+          "text": "ভালো স্ট্রাকচার — টিমের জন্য পছন্দ হয়েছে।",
+          "posted_at": "2025-04-03T09:00:00Z"
+        }
+      ],
+       "picture": "src/assets/chapeau-tricolore-eyes-freedom-440x440.webp"
+    },
+    {
+      "id": 106,
+      "title": "Netfilx-er ১০ টি must-watch সিরিজ 2025",
+      "slug": "netflix-must-watch-2025",
+      "category_id": 6,
+      "author": "Rumana Sultana",
+      "published_at": "2025-09-05T20:10:00Z",
+      "excerpt": "এই বছর দেখে ফেলতে মন-Chilling ১০টি সিরিজ। সংক্ষিপ্ত ব্লুব এবং ঝালক।",
+      "content": "সিরিজগুলোর প্লট, কারা অভিনয় করেছে এবং কেন দেখতে হবে।",
+      "tags": ["entertainment", "netflix", "series"],
+      "views": 19250,
+      "comments_count": 8,
+      "comments": [
+        {
+          "id": 9008,
+          "author": "Joya",
+          "text": "৭ নম্বর সিরিজটা সত্যিই মস্ত!",
+          "posted_at": "2025-09-06T08:45:00Z"
+        },
+        {
+          "id": 9009,
+          "author": "Tahsin",
+          "text": "কোনটাতে সাবটাইটেল আছে জানেন?",
+          "posted_at": "2025-09-06T10:30:00Z"
+        }
+      ],
+       "picture": "src/assets/motorcycle-safety-helmet-300x300.webp"
+    }
+  ]
